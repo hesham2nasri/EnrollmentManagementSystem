@@ -1,0 +1,7 @@
+﻿namespace EnrollmentManagementSystem.Shared.DTOS.Roles
+{
+    public class UpdateRoleDto
+    {
+        public string Name { get; set; } = string.Empty;
+    }
+}
